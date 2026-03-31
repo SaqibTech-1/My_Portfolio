@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | John Doe</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Mobile Menu Toggle -->
+    <div class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <span class="logo-icon"><i class="fas fa-code"></i></span>
+          <span class="logo-text">MS</span>
+        </div>
+        <span class="logo-name">Muhammad Saqib</span>
+      </div>
+
+      <ul class="nav-links">
+        <li>
+          <a href="#home" class="nav-link active" data-section="home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="nav-link" data-section="about">
+            <i class="fas fa-user"></i>
+            <span>About</span>
+          </a>
+        </li>
+        <li>
+          <a href="#services" class="nav-link" data-section="services">
+            <i class="fas fa-briefcase"></i>
+            <span>Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="nav-link" data-section="contact">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <div class="social-links">
+          <a
+            target="_blank"
+            href="https://github.com/SaqibTech-1"
+            aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            target="_blank"
+            href="https://www.linkedin.com/in/saqib-nasir-004384342/"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a
+            target="_blank"
+            href="https://www.facebook.com/profile.php?id=100092627809385"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a
+            target="_blank"
+            href="https://wa.me/923299296212/?text=Hello%20I%20am%20interested%20in%20your%20services"
+            aria-label="Whatsapp"
+            ><i class="fab fa-whatsapp"></i
+          ></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Home Section -->
+      <section id="home" class="section active">
+        <div class="container">
+          <div class="home-grid">
+            <div class="home-content">
+              <div class="intro-text">
+                <span class="greeting reveal">Hello, I'm</span>
+                <h1 class="name reveal">Muhammad Saqib</h1>
+                <div class="typing-container reveal">
+                  <span class="typing-text">I'm a </span>
+                  <span class="typing-role" id="typingRole"></span>
+                  <span class="cursor">|</span>
+                </div>
+                <p class="description reveal">
+                  Passionate about creating beautiful, functional, and
+                  user-centered digital experiences. With over 2 years of
+                  experience in frontend development and designing.
+                </p>
+                <div class="cta-buttons reveal">
+                  <a href="#contact" class="btn btn-primary">
+                    <span>Hire Me</span>
+                    <i class="fas fa-paper-plane"></i>
+                  </a>
+                  <a href="./Assets/MY-CV.pdf" class="btn btn-secondary">
+                    <span>Download CV</span>
+                    <i class="fas fa-download"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+            </div>
+            <div class="home-image">
+              <div class="image-wrapper reveal">
+                <div class="image-border"></div>
+                <div class="image-container">
+                  <div class="image-glow"></div>
+                  <img src="./Assets/myimage.jpeg" alt="Muhammad Saqib" />
+                </div>
+                <div class="floating-badge badge-1">
+                  <i class="fas fa-code"></i>
+                  <span>2+ Years</span>
+                </div>
+                <div class="floating-badge badge-2">
+                  <i class="fas fa-check"></i>
+                  <span>10+ Projects</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">Get to know</span>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-image reveal">
+              <div class="about-image-wrapper">
+                <img src="./Assets/about-image.jpeg" alt="Working" />
+                <div class="experience-badge">
+                  <span class="years">2</span>
+                  <span class="text">Years<br />Experience</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-content">
+              <div class="about-text reveal">
+                <h3>Frontend Developer & UI/UX Designer</h3>
+                <p>
+                  I’m a Frontend Developer specializing in Angular 16, with
+                  hands-on experience building responsive, user-friendly, and
+                  performance-optimized web applications.
+                </p>
+                <p>
+                  I recently completed a 1-year internship at Persistent
+                  Solutions, where I worked on real-world Angular projects,
+                  collaborated with UI/UX designers and backend developers, and
+                  followed professional development workflows. My work focused
+                  on clean component architecture, responsive layouts, API
+                  integration, and cross-browser compatibility.
+                </p>
+              </div>
+              <div class="about-details reveal">
+                <div class="detail-item">
+                  <i class="fas fa-user"></i>
+                  <span>Muhammad Saqib</span>
+                </div>
+                <div class="detail-item">
+                  <i class="fas fa-envelope"></i>
+                  <span>msaqibtech1@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>New Karachi, Karachi, Pakistan</span>
+                </div>
+                <div class="detail-item">
+                  <i class="fas fa-briefcase"></i>
+                  <span>Available for Freelance</span>
+                </div>
+              </div>
+              <div class="about-buttons reveal">
+                <a href="#contact" class="btn btn-primary">
+                  <span>Hire Me</span>
+                  <i class="fas fa-paper-plane"></i>
+                </a>
+                <a href="./Assets/MY-CV.pdf" class="btn btn-secondary">
+                  <span>Download CV</span>
+                  <i class="fas fa-download"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Section -->
+          <div class="skills-section">
+            <h3 class="skills-title reveal">My Skills</h3>
+            <div class="skills-grid">
+              <div class="skill-item reveal">
+                <div class="skill-header">
+                  <div class="skill-info">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                  </div>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-header">
+                  <div class="skill-info">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                  </div>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="80"></div>
+                </div>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-header">
+                  <div class="skill-info">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                  </div>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="70"></div>
+                </div>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-header">
+                  <div class="skill-info">
+                    <i class="fab fa-react"></i>
+                    <span>Angular</span>
+                  </div>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="70"></div>
+                </div>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-header">
+                  <div class="skill-info">
+                    <i class="fab fa-node-js"></i>
+                    <span>ASP.NET Core</span>
+                  </div>
+                  <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="70"></div>
+                </div>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-header">
+                  <div class="skill-info">
+                    <i class="fab fa-figma"></i>
+                    <span>Graphic Designing</span>
+                  </div>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">What I do</span>
+            <h2 class="section-title">My Services</h2>
+          </div>
+          <div class="services-grid">
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <h3 class="service-title">Frontend Development</h3>
+              <p class="service-description">
+                Building responsive, fast, and scalable web applications using
+                modern technologies like Angular, ASP.NET Core WebAPI, and
+                SQL-Server & PostgreSQL (Database).
+              </p>
+              <div class="service-glow"></div>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <i class="fas fa-palette"></i>
+              </div>
+              <h3 class="service-title">UI/UX Design</h3>
+              <p class="service-description">
+                Creating beautiful, intuitive user interfaces with a focus on
+                user experience and accessibility. Modern and clean designs.
+              </p>
+              <div class="service-glow"></div>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <i class="fas fa-pen-fancy"></i>
+              </div>
+              <h3 class="service-title">Content Writing</h3>
+              <p class="service-description">
+                Professional content writing services for websites, blogs, and
+                marketing materials. SEO-optimized and engaging content.
+              </p>
+              <div class="service-glow"></div>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <i class="fas fa-laptop"></i>
+              </div>
+              <h3 class="service-title">Freelance Work</h3>
+              <p class="service-description">
+                Available for freelance projects of all sizes. From small
+                landing pages to complex web applications and everything in
+                between.
+              </p>
+              <div class="service-glow"></div>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h3 class="service-title">Responsive Design</h3>
+              <p class="service-description">
+                Ensuring your website looks and works perfectly on all devices -
+                from mobile phones to large desktop monitors.
+              </p>
+              <div class="service-glow"></div>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <i class="fas fa-search"></i>
+              </div>
+              <h3 class="service-title">SEO Optimization</h3>
+              <p class="service-description">
+                Optimizing websites for search engines to improve visibility and
+                rankings. Technical SEO and on-page optimization.
+              </p>
+              <div class="service-glow"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">Get in touch</span>
+            <h2 class="section-title">Contact Me</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-intro reveal">
+                <h3>Let's Talk</h3>
+                <p>
+                  I'm always open to discussing new projects, creative ideas, or
+                  opportunities to be part of your visions. Feel free to reach
+                  out!
+                </p>
+              </div>
+              <div class="contact-details">
+                <div class="contact-item reveal">
+                  <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div class="contact-text">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:msaqibtech1@gmail.com"
+                      >msaqibtech1@gmail.com</a
+                    >
+                  </div>
+                </div>
+                <div class="contact-item reveal">
+                  <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                  </div>
+                  <div class="contact-text">
+                    <span class="contact-label">Phone</span>
+                    <a href="tel:+92329-9296212">+92 329-9296212</a>
+                  </div>
+                </div>
+                <div class="contact-item reveal">
+                  <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <div class="contact-text">
+                    <span class="contact-label">Location</span>
+                    <span>New Karachi, Karachi, Pakistan</span>
+                  </div>
+                </div>
+                <!-- <div class="contact-item reveal">
+                  <div class="contact-icon">
+                    <i class="fas fa-building"></i>
+                  </div>
+                  <div class="contact-text">
+                    <span class="contact-label">Office</span>
+                    <span>Godhra Muslim Town</span>
+                  </div>
+                </div> -->
+              </div>
+              <div class="contact-social reveal">
+                <span>Follow me:</span>
+                <div class="social-icons">
+                  <a
+                    target="_blank"
+                    href="https://github.com/SaqibTech-1"
+                    aria-label="GitHub"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                  <a
+                    target="_blank"
+                    href="https://www.linkedin.com/in/saqib-nasir-004384342/"
+                    aria-label="LinkedIn"
+                    ><i class="fab fa-linkedin"></i
+                  ></a>
+                  <a
+                    target="_blank"
+                    href="https://www.facebook.com/profile.php?id=100092627809385"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook"></i
+                  ></a>
+                  <a
+                    target="_blank"
+                    href="https://wa.me/923299296212/?text=Hello%20I%20am%20interested%20in%20your%20services"
+                    aria-label="Whatsapp"
+                    ><i class="fab fa-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-wrapper reveal">
+              <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Muhammad Saqib"
+                    required
+                  />
+                  <i class="fas fa-user"></i>
+                </div>
+                <div class="form-group">
+                  <label for="email">Your Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="msaqibtech1@gmail.com"
+                    required
+                  />
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Project Inquiry"
+                  />
+                  <i class="fas fa-tag"></i>
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Your message here..."
+                    required
+                  ></textarea>
+                  <i class="fas fa-comment"></i>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <span>Send Message</span>
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Map Section -->
+          <div class="map-section reveal">
+            <div class="map-placeholder">
+              <i class="fas fa-map-marked-alt"></i>
+              <span>New Karachi, Karachi, Pakistan</span>
+              <p>Feel free to visit my office</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-icon"><i class="fas fa-code"></i></span>
+            <span class="logo-text">MS</span>
+          </div>
+          <p class="footer-text">© 2026 Muhammad Saqib. All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
